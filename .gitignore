@@ -1,0 +1,8 @@
+/lensara
+/lensaraussy
+*.exe
+*.test
+coverage.out
+.built
+.failed
+.DS_Store
